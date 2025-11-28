@@ -8,4 +8,4 @@
 
 # Привет, я студент
 ## Лабораторная работа №2
- https://kuramso.github.io/IP/before_29/journal.html
+ https://kuramso.github.io/IP/before_29/index.html
