@@ -7,5 +7,5 @@
  https://kuramso.github.io/IP/lab2/journal.html
 
 # Привет, я студент
-## Лабораторная работа №2
+## Клетцки
  https://kuramso.github.io/IP/before_29/index.html
